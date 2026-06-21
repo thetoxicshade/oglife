@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>OG Life in DR | Events & Vacations</title>
+    <style>
+        /* Base Reset & Variables */
+        :root {
+            --gold: #d4af37;
+            --gold-gradient: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            --bg-dark: #050505;
+            --bg-card: #111111;
+            --text-light: #ffffff;
+            --text-muted: #aaaaaa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .gold-text {
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 800px; /* Constrained for perfect poster viewing */
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header / Hero */
+        header {
+            text-align: center;
+            padding: 40px 15px 20px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .logo-img {
+            max-width: 180px;
+            margin-bottom: 20px;
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .hero-tagline {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+        }
+
+        /* Navigation Links */
+        .nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            background: rgba(5, 5, 5, 0.95);
+            backdrop-filter: blur(5px);
+            z-index: 100;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .nav-pills a {
+            color: var(--text-light);
+            text-decoration: none;
+            padding: 8px 16px;
+            border: 1px solid var(--gold);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-pills a:hover {
+            background: var(--gold-gradient);
+            color: #000;
+            border-color: transparent;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        /* Image Display Grid */
+        .poster-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        .poster-card {
+            background: var(--bg-card);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+        }
+
+        .poster-card img {
+            width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        /* Floating Action Button - WhatsApp */
+        .fab-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            text-decoration: none;
+            z-index: 1000;
+            transition: transform 0.2s ease;
+        }
+
+        .fab-whatsapp:hover {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 15px 80px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Media Queries for Desktop Optimization */
+        @media (min-width: 768px) {
+            .poster-grid.multi {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-pills {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Brand -->
+    <header>
+        <div class="container">
+            <img src="logo.jpeg" alt="OG Life in DR Logo" class="logo-img">
+            <h1>OG <span class="gold-text">Life in DR</span></h1>
+            <p class="hero-tagline">Events & Vacations</p>
+        </div>
+    </header>
+
+    <!-- Sticky Navigation -->
+    <nav class="nav-pills">
+        <a href="#jet-ski">Jet Skis</a>
+        <a href="#nightlife">Nightlife</a>
+        <a href="#villas">Villas</a>
+        <a href="#transport">Transport</a>
+        <a href="#security">Security</a>
+    </nav>
+
+    <main class="container">
+        <!-- Overview Section -->
+        <section id="overview">
+            <div class="poster-grid">
+                <div class="poster-card"><img src="oglife.jpeg" alt="OG Life Hero"></div>
+                <div class="poster-card"><img src="lifeindr.jpeg" alt="Life in DR"></div>
+                <div class="poster-card"><img src="allinone.jpeg" alt="All In One Packages"></div>
+            </div>
+        </section>
+
+        <!-- Jet Ski Experiences -->
+        <section id="jet-ski">
+            <div class="section-header">
+                <h2 class="gold-text">Jet Ski Experiences</h2>
+                <p>Adrenaline. Freedom. Pure Caribbean Energy.</p>
+            </div>
+            <div class="poster-grid multi">
+                <div class="poster-card"><img src="jeski.jpeg" alt="Jet Ski Adrenaline"></div>
+                <div class="poster-card"><img src="jetski2.jpeg" alt="Jet Ski Premium"></div>
+                <div class="poster-card"><img src="jetski3.jpeg" alt="Jet Ski Tours"></div>
+                <div class="poster-card"><img src="jetski4.jpeg" alt="Jet Ski Couples"></div>
+                <div class="poster-card"><img src="jetski5.jpeg" alt="Jet Ski Lifestyle"></div>
+            </div>
+        </section>
+
+        <!-- Nightlife -->
+        <section id="nightlife">
+            <div class="section-header">
+                <h2 class="gold-text">Nightlife VIP</h2>
+                <p>Live the night. Own the moment.</p>
+            </div>
+            <div class="poster-grid">
+                <div class="poster-card"><img src="NIGHTLIFE.jpeg" alt="VIP Nightlife Experience"></div>
+            </div>
+        </section>
+
+        <!-- Luxury Villas -->
+        <section id="villas">
+            <div class="section-header">
+                <h2 class="gold-text">Luxury Villas</h2>
+                <p>Your Private Paradise.</p>
+            </div>
+            <div class="poster-grid">
+                <div class="poster-card"><img src="villas.jpeg" alt="Exclusive Luxury Villas"></div>
+            </div>
+        </section>
+
+        <!-- Transportation -->
+        <section id="transport">
+            <div class="section-header">
+                <h2 class="gold-text">VIP Transportation</h2>
+                <p>Arrive in paradise. We take care of the rest.</p>
+            </div>
+            <div class="poster-grid">
+                <div class="poster-card"><img src="transport.jpeg" alt="Luxury Vehicles"></div>
+                <div class="poster-card"><img src="transport2.jpeg" alt="Airport Transfers"></div>
+                <div class="poster-card"><img src="transport3.jpeg" alt="Chauffeur Services"></div>
+            </div>
+        </section>
+
+        <!-- Security & Protection -->
+        <section id="security">
+            <div class="section-header">
+                <h2 class="gold-text">Executive Protection</h2>
+                <p>Your safety is our mission.</p>
+            </div>
+            <div class="poster-grid">
+                <div class="poster-card"><img src="protection.jpeg" alt="Security Services"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h2 class="gold-text">OG LIFE IN DR</h2>
+            <p>Punta Cana, Dominican Republic</p>
+            <p>Contact: 809-918-0982</p>
+            <p style="margin-top: 20px; font-size: 0.8rem; border-top: 1px solid #333; padding-top: 20px;">
+                © 2026 OG Life in DR. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Action Button -->
+    <a href="https://wa.me/18099180982" target="_blank" class="fab-whatsapp" aria-label="Chat on WhatsApp">
+        <!-- Minimal SVG for WhatsApp Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </a>
+
+</body>
+</html>
